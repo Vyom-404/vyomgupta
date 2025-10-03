@@ -1,0 +1,613 @@
+html {
+        scroll-behavior: smooth;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: #000;
+        color: #fff;
+        overflow-x: hidden;
+      }
+
+      .animated-bg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        overflow: hidden;
+      }
+
+      .particle {
+        position: absolute;
+        width: 2px;
+        height: 2px;
+        background: #fff;
+        border-radius: 50%;
+        animation: float-particle 20s infinite ease-in-out;
+      }
+
+      .particle:nth-child(1) {
+        left: 10%;
+        animation-delay: 0s;
+        animation-duration: 15s;
+      }
+
+      .particle:nth-child(2) {
+        left: 20%;
+        animation-delay: 2s;
+        animation-duration: 18s;
+      }
+
+      .particle:nth-child(3) {
+        left: 30%;
+        animation-delay: 4s;
+        animation-duration: 20s;
+      }
+
+      .particle:nth-child(4) {
+        left: 40%;
+        animation-delay: 1s;
+        animation-duration: 22s;
+      }
+
+      .particle:nth-child(5) {
+        left: 50%;
+        animation-delay: 3s;
+        animation-duration: 16s;
+      }
+
+      .particle:nth-child(6) {
+        left: 60%;
+        animation-delay: 5s;
+        animation-duration: 19s;
+      }
+
+      .particle:nth-child(7) {
+        left: 70%;
+        animation-delay: 2s;
+        animation-duration: 21s;
+      }
+
+      .particle:nth-child(8) {
+        left: 80%;
+        animation-delay: 4s;
+        animation-duration: 17s;
+      }
+
+      .particle:nth-child(9) {
+        left: 90%;
+        animation-delay: 1s;
+        animation-duration: 23s;
+      }
+
+      .particle:nth-child(10) {
+        left: 15%;
+        animation-delay: 3s;
+        animation-duration: 18s;
+      }
+
+      .line {
+        position: absolute;
+        width: 1px;
+        height: 100px;
+        background: linear-gradient(180deg, transparent, #fff, transparent);
+        animation: move-line 15s infinite linear;
+      }
+
+      .line:nth-child(11) {
+        left: 25%;
+        animation-delay: 0s;
+      }
+
+      .line:nth-child(12) {
+        left: 55%;
+        animation-delay: 3s;
+      }
+
+      .line:nth-child(13) {
+        left: 75%;
+        animation-delay: 6s;
+      }
+
+      @keyframes float-particle {
+        0%,
+        100% {
+          transform: translateY(100vh) translateX(0);
+          opacity: 0;
+        }
+
+        10% {
+          opacity: 1;
+        }
+
+        90% {
+          opacity: 1;
+        }
+
+        50% {
+          transform: translateY(-10vh) translateX(50px);
+        }
+      }
+
+      @keyframes move-line {
+        0% {
+          transform: translateY(-100px);
+          opacity: 0;
+        }
+
+        50% {
+          opacity: 1;
+        }
+
+        100% {
+          transform: translateY(100vh);
+          opacity: 0;
+        }
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeInLeft {
+        from {
+          opacity: 0;
+          transform: translateX(-30px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      @keyframes fadeInRight {
+        from {
+          opacity: 0;
+          transform: translateX(30px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      @keyframes slideDown {
+        from {
+          opacity: 0;
+          transform: translateY(-50px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+
+        50% {
+          transform: scale(1.05);
+        }
+      }
+
+      @keyframes rotate {
+        from {
+          transform: rotate(0deg);
+        }
+
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @keyframes glow {
+        0%,
+        100% {
+          box-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+        }
+
+        50% {
+          box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+        }
+      }
+
+      header {
+        padding: 20px 0;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        background: rgba(0, 0, 0, 0.95);
+        backdrop-filter: blur(10px);
+        z-index: 1000;
+        border-bottom: 1px solid #333;
+        animation: slideDown 1s ease;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      .logo {
+        font-size: 24px;
+        font-weight: bold;
+        animation: fadeInLeft 1s ease;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+        gap: 30px;
+      }
+
+      nav li {
+        animation: fadeInUp 1s ease;
+      }
+
+      nav li:nth-child(1) {
+        animation-delay: 0.1s;
+        opacity: 0;
+        animation-fill-mode: forwards;
+      }
+
+      nav li:nth-child(2) {
+        animation-delay: 0.2s;
+        opacity: 0;
+        animation-fill-mode: forwards;
+      }
+
+      nav li:nth-child(3) {
+        animation-delay: 0.3s;
+        opacity: 0;
+        animation-fill-mode: forwards;
+      }
+
+      nav li:nth-child(4) {
+        animation-delay: 0.4s;
+        opacity: 0;
+        animation-fill-mode: forwards;
+      }
+
+      nav li:nth-child(5) {
+        animation-delay: 0.5s;
+        opacity: 0;
+        animation-fill-mode: forwards;
+      }
+
+      nav a {
+        color: #fff;
+        text-decoration: none;
+        transition: all 0.3s;
+        position: relative;
+      }
+
+      nav a::after {
+        content: "";
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: #fff;
+        transition: width 0.3s;
+      }
+
+      nav a:hover::after {
+        width: 100%;
+      }
+
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding-top: 80px;
+        position: relative;
+      }
+
+      .hero-content h1 {
+        font-size: 72px;
+        margin-bottom: 20px;
+        animation: fadeInUp 1.5s ease;
+      }
+
+      .hero-content p {
+        font-size: 28px;
+        color: #999;
+        margin-bottom: 40px;
+        animation: fadeInUp 1.5s ease 0.3s backwards;
+      }
+
+      .button {
+        padding: 15px 40px;
+        background: #fff;
+        color: #000;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: bold;
+        display: inline-block;
+        transition: all 0.3s;
+        animation: fadeInUp 1.5s ease 0.6s backwards;
+      }
+
+      .button:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+      }
+
+      .about {
+        padding: 100px 20px;
+        background: #0a0a0a;
+        position: relative;
+      }
+
+      .about-container {
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .about-content h2 {
+        font-size: 48px;
+        margin-bottom: 30px;
+        animation: fadeInUp 1s ease;
+      }
+
+      .about-content p {
+        font-size: 18px;
+        line-height: 1.8;
+        color: #ccc;
+        margin-bottom: 20px;
+        animation: fadeInUp 1s ease 0.2s backwards;
+      }
+
+      .skills {
+        padding: 100px 20px;
+        background: #000000;
+      }
+
+      .skills h2 {
+        text-align: center;
+        font-size: 48px;
+        margin-bottom: 60px;
+        animation: fadeInUp 1s ease;
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 40px;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      .skill-item {
+        text-align: center;
+        padding: 40px;
+        background: #000000;
+        border: 1px solid #333;
+        border-radius: 10px;
+        transition: all 0.5s;
+        animation: fadeInUp 1s ease;
+      }
+
+      .skill-item:hover {
+        transform: translateY(-10px) scale(1.05);
+        border-color: #ffffff;
+      }
+
+      .skill-logo {
+        width: 100px;
+        height: 100px;
+        margin: 0 auto 20px;
+        transition: all 0.3s;
+        object-fit: contain;
+        filter: none;
+        background: transparent;
+        display: block;
+      }
+
+      .skill-item h3 {
+        font-size: 24px;
+        margin-top: 15px;
+      }
+
+      .projects {
+        padding: 100px 20px;
+        background: #0a0a0a;
+      }
+
+      .projects h2 {
+        text-align: center;
+        font-size: 48px;
+        margin-bottom: 60px;
+        animation: fadeInUp 1s ease;
+      }
+
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .project-card {
+        background: #111;
+        border: 1px solid #333;
+        border-radius: 15px;
+        overflow: hidden;
+        transition: all 0.5s;
+        animation: fadeInUp 1s ease;
+      }
+
+      .project-card:nth-child(1) {
+        animation-delay: 0.1s;
+      }
+
+      .project-card:nth-child(2) {
+        animation-delay: 0.2s;
+      }
+
+      .project-card:nth-child(3) {
+        animation-delay: 0.3s;
+      }
+
+      .project-card:hover {
+        transform: translateY(-15px) scale(1.02);
+        border-color: #fff;
+        box-shadow: 0 20px 50px rgba(255, 255, 255, 0.2);
+      }
+
+      .project-image {
+        width: 100%;
+        height: 200px;
+        background: linear-gradient(135deg, #222 0%, #000 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 64px;
+        font-weight: bold;
+        color: #333;
+        transition: all 0.5s;
+      }
+
+      .project-card:hover .project-image {
+        background: linear-gradient(135deg, #333 0%, #111 100%);
+        color: #666;
+      }
+
+      .project-content {
+        padding: 30px;
+      }
+
+      .project-content h3 {
+        font-size: 24px;
+        margin-bottom: 15px;
+      }
+
+      .project-content p {
+        color: #999;
+        line-height: 1.6;
+        margin-bottom: 20px;
+      }
+
+      .social {
+        padding: 100px 20px;
+        background: #000;
+      }
+
+      .social h2 {
+        text-align: center;
+        font-size: 48px;
+        margin-bottom: 60px;
+        animation: fadeInUp 1s ease;
+      }
+
+      .social-links {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .social-item:nth-child(1) {
+        animation-delay: 0.1s;
+      }
+
+      .social-item:nth-child(2) {
+        animation-delay: 0.2s;
+      }
+
+      .social-item:nth-child(3) {
+        animation-delay: 0.3s;
+      }
+
+      .social-item:nth-child(4) {
+        animation-delay: 0.4s;
+      }
+
+      .social-icon {
+        width: 80px;
+        height: 80px;
+        background: #111;
+        border: 2px solid #333;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 15px;
+        transition: all 0.5s;
+        text-decoration: none;
+        color: #fff;
+        font-size: 32px;
+      }
+
+      .social-icon:hover {
+        background: #fff;
+        color: #000;
+        border-color: #fff;
+        transform: translateY(-10px) rotate(360deg);
+        box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+      }
+
+      .social-item p {
+        color: #999;
+        font-size: 16px;
+        text-align: center;
+      }
+
+      footer {
+        padding: 40px 20px;
+        text-align: center;
+        background: #000;
+        border-top: 1px solid #333;
+      }
+
+      footer p {
+        color: #999;
+        animation: fadeInUp 1s ease;
+      }
+
+      @media (max-width: 768px) {
+        .hero-content h1 {
+          font-size: 48px;
+        }
+
+        nav ul {
+          gap: 15px;
+        }
+
+        .social-links {
+          gap: 30px;
+        }
+      }
